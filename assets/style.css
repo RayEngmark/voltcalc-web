@@ -1,0 +1,149 @@
+:root {
+  --navy: #1A2C45;
+  --navy-dark: #0F1B2E;
+  --copper: #B87333;
+  --bg: #F5F5F2;
+  --surface-alt: #EBECEC;
+  --text: #0F1B2E;
+  --text-dim: #475569;
+  --text-muted: #94A3B8;
+  --border: #DDE1E5;
+  --radius: 12px;
+  --max-width: 720px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 24px 96px;
+}
+
+header.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+header.brand .mark {
+  width: 36px;
+  height: 36px;
+  background: var(--navy);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header.brand .mark svg {
+  width: 22px;
+  height: 22px;
+}
+
+header.brand .name {
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.2px;
+  color: var(--text);
+}
+
+header.brand .app {
+  font-weight: 400;
+  font-size: 15px;
+  color: var(--text-dim);
+  margin-left: 4px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  margin: 0 0 8px;
+  line-height: 1.15;
+}
+
+.updated {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  margin: 40px 0 12px;
+  color: var(--text);
+}
+
+p {
+  color: var(--text-dim);
+  margin: 0 0 16px;
+}
+
+a {
+  color: var(--copper);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(184, 115, 51, 0.3);
+}
+a:hover { border-bottom-color: var(--copper); }
+
+code {
+  background: var(--surface-alt);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "SF Mono", Menlo, monospace;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.card .label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 8px;
+}
+
+.card .value {
+  font-size: 18px;
+  color: var(--text);
+}
+
+footer {
+  margin-top: 80px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+footer a { color: var(--text-muted); border-bottom-color: transparent; }
+footer a:hover { color: var(--text); }
+
+@media (max-width: 600px) {
+  main { padding: 32px 20px 64px; }
+  h1 { font-size: 28px; }
+}
